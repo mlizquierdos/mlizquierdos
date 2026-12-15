@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 
 <img align='right' src="img/chica_con_pc.gif" width="230">
-<p><em>Profesora del <a href="https://iesvenancioblanco.es/"> IES Venancio Blanco </a><img src="img/escuela_publica.gif" width="150"></br>Perfil en construcción...<a href="#"> (en pruebas) </a><img src="img/gato_tecleando.gif" width="30"> 
+<p><em>Profesora del <a href="https://iesvenancioblanco.es/"> IES Venancio Blanco </a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"></br>Perfil en construcción...<a href="#"> (en pruebas) </a><img src="img/gato_tecleando.gif" width="30"> 
 </em></p>
 
 [![Twitter: mlizquierdos](https://img.shields.io/twitter/follow/mlizquierdos?style=social)](https://twitter.com/mlizquierdos)
