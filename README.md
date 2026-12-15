@@ -1,4 +1,4 @@
-## 👋 Bienvenidos!!! Soy Lourdes <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50">
+## <a href="https://github.com/mlizquierdos"><img src="https://github.com/mlizquierdos.png?size=100" width="40" alt="Foto de perfil de Lourdes"></a> ¡Bienvenidos! Soy Lourdes <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50">
 
 <!--
 **mlizquierdos/mlizquierdos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
