@@ -1,4 +1,4 @@
-## <a href="https://github.com/mlizquierdos"><img src="https://github.com/mlizquierdos.png?size=100" width="40" alt="Foto de perfil de Lourdes"></a> ¡Bienvenidos! Soy Lourdes <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50">
+## <a href="https://github.com/mlizquierdos"><img src="https://github.com/mlizquierdos.png?size=80" width="40" alt="Foto de perfil de Lourdes"></a> ¡Bienvenidos! Soy Lourdes <img src="img/gato_giphy.gif" width="60">
 
 <!--
 **mlizquierdos/mlizquierdos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -16,8 +16,8 @@ Here are some ideas to get you started:
 -->
 
 
-<img align='right' src="https://media.giphy.com/media/ieyl9zmCjO4b4t6qoY/giphy.gif" width="230">
-<p><em>Profesora del <a href="https://iesvenancioblanco.es/"> IES Venancio Blanco </a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"></br>Perfil en construcción...<a href="#"> (en pruebas) </a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+<img align='right' src="img/chica_con_pc.gif" width="230">
+<p><em>Profesora del <a href="https://iesvenancioblanco.es/"> IES Venancio Blanco </a><img src="img/gato_luna.gif" width="30"></br>Perfil en construcción...<a href="#"> (en pruebas) </a><img src="img/gato_tecleando.gif" width="30"> 
 </em></p>
 
 [![Twitter: mlizquierdos](https://img.shields.io/twitter/follow/mlizquierdos?style=social)](https://twitter.com/mlizquierdos)
