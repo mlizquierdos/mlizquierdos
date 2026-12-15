@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 
 <img align='right' src="img/chica_con_pc.gif" width="230">
-<p><em>Profesora del <a href="https://iesvenancioblanco.es/"> IES Venancio Blanco </a><img src="img/escuela_publica.gif" width="30"></br>Perfil en construcción...<a href="#"> (en pruebas) </a><img src="img/gato_tecleando.gif" width="30"> 
+<p><em>Profesora del <a href="https://iesvenancioblanco.es/"> IES Venancio Blanco </a><img src="img/escuela_publica.gif" width="50"></br>Perfil en construcción...<a href="#"> (en pruebas) </a><img src="img/gato_tecleando.gif" width="30"> 
 </em></p>
 
 [![Twitter: mlizquierdos](https://img.shields.io/twitter/follow/mlizquierdos?style=social)](https://twitter.com/mlizquierdos)
@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 [![GitHub mlizquierdos](https://img.shields.io/github/followers/mlizquierdos?label=follow&style=social)](https://github.com/mlizquierdos)
 
 
-### <img src="img/gato_luna.giff" width="50"> A little more about me...  
+### <img src="img/gato_luna.gif" width="50"> Sobre mí...  
 
 ---
 
